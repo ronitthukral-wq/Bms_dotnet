@@ -1,0 +1,9 @@
+@rootURL = http://localhost:5149
+
+GET {{rootURL}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{rootURL}}/Books
+Accept: application/json
